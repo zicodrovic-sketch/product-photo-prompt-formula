@@ -1,9 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Write the product-photo prompt formula entry to /output/entry.txt."""
 
-ENTRY = """Swap only [PRODUCT] (include colour/material); keep every slot fixed.
-Template: [PRODUCT]. Lighting: diffused softbox 45° upper-left, soft shadow. Background: seamless white sweep. Camera angle: 45° three-quarter, centred, fills 80% of frame. Lens: 85mm, f/8. Style: photorealistic minimalist catalog photo, sharp focus, true colour, square crop; no props, hands, text, glare or reflections.
-Example: Matte black earbud case, diffused softbox 45° upper-left with soft shadow, seamless white sweep, 45° three-quarter, centred filling 80% of frame, 85mm f/8, photorealistic minimalist catalog photo, sharp focus, true colour, square crop, no props, hands, text, glare or reflections."""
+ENTRY = """Swap only [PRODUCT] (colour+material); change nothing else. Template: [PRODUCT], centred, upright, 80% of frame. Lighting: softbox 45° upper-left, bounce card right, soft shadow lower-right. Background: seamless light-grey sweep, faint horizon. Camera angle: 45° three-quarter, level with centre. Lens: 85mm, f/8, deep focus. Style: photorealistic catalog photo, true colour, crisp edges, square crop; no props, hands, text, glare. Example: cobalt-blue ceramic mug, centred upright, 80% of frame, softbox 45° upper-left, bounce card right, soft shadow lower-right, seamless light-grey sweep, faint horizon, 45° three-quarter level with centre, 85mm f/8 deep focus, photorealistic catalog photo, true colour, crisp edges, square crop, no props, hands, text, glare."""
 
 import os
 
